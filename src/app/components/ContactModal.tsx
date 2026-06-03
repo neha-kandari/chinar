@@ -173,7 +173,6 @@ export default function ContactModal({ open, isOpen, onClose }: ContactModalProp
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00a54f] focus:border-transparent outline-none transition-all"
-                        placeholder="John Doe"
                       />
                     </div>
 
@@ -189,7 +188,6 @@ export default function ContactModal({ open, isOpen, onClose }: ContactModalProp
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00a54f] focus:border-transparent outline-none transition-all"
-                        placeholder="john@example.com"
                       />
                     </div>
                   </div>
@@ -207,7 +205,6 @@ export default function ContactModal({ open, isOpen, onClose }: ContactModalProp
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00a54f] focus:border-transparent outline-none transition-all"
-                        placeholder="+1 (555) 123-4567"
                       />
                     </div>
 
@@ -222,7 +219,6 @@ export default function ContactModal({ open, isOpen, onClose }: ContactModalProp
                         value={formData.company}
                         onChange={handleChange}
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00a54f] focus:border-transparent outline-none transition-all"
-                        placeholder="Your Company"
                       />
                     </div>
                   </div>
@@ -261,7 +257,6 @@ export default function ContactModal({ open, isOpen, onClose }: ContactModalProp
                       required
                       rows={4}
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00a54f] focus:border-transparent outline-none transition-all resize-none"
-                      placeholder="Tell us about your logistics needs..."
                     />
                   </div>
 
